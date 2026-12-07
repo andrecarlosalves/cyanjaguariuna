@@ -288,7 +288,7 @@ fieldset{border:0; padding:0; margin:0}
 .fbottom{margin-top:40px; padding-top:20px; border-top:1px solid rgba(255,255,255,.07); display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-size:.88rem; color:#7A7A7A}
 .fbottom em{color:#E5E5E5}
 .fbottom button{background:none; border:0; color:#A3A3A3; font:inherit; cursor:pointer; padding:0; text-decoration:underline; text-underline-offset:3px}
-.float-wa{position:fixed; right:20px; bottom:calc(20px + env(safe-area-inset-bottom,0px)); z-index:40; display:flex; align-items:center; gap:10px; height:56px; padding:0 20px 0 16px; border-radius:999px; background:#25D366; color:#062B15; text-decoration:none; font-weight:600; box-shadow:0 10px 30px rgba(0,0,0,.3); transition:transform .2s}
+.float-wa{position:fixed; right:20px; bottom:calc(96px + env(safe-area-inset-bottom,0px)); z-index:40; display:flex; align-items:center; gap:10px; height:56px; padding:0 20px 0 16px; border-radius:999px; background:#25D366; color:#062B15; text-decoration:none; font-weight:600; box-shadow:0 10px 30px rgba(0,0,0,.3); transition:transform .2s}
 .float-wa:hover{transform:translateY(-2px)}
 .float-wa{transition:transform .3s,opacity .3s}
 .float-wa.off{opacity:0; transform:translateY(16px) scale(.9); pointer-events:none}
