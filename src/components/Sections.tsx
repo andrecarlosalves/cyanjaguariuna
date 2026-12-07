@@ -18,7 +18,7 @@ export function Hero() {
             <span className="ln hl">em Jaguariúna</span>
             <span className="ln hl">e região</span>
           </h1>
-          <p className="lead">Emissão e renovação de e-CPF e e-CNPJ por videoconferência, na unidade ou no seu endereço.</p>
+          <p className="lead">Emissão e renovação de <strong>e-CPF</strong> e <strong>e-CNPJ</strong> do jeito que for melhor para você: por videoconferência, na nossa unidade ou no seu endereço.</p>
         </div>
         <Scanner />
       </div>
