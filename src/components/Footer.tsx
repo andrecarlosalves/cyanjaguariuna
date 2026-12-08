@@ -61,6 +61,7 @@ export default function Footer() {
               <button type="button" onClick={() => dlg.current?.showModal()}>Política de Privacidade</button>
             </span>
           </div>
+          <p className="credit">Desenvolvido por <b>André Alves</b></p>
         </div>
       </footer>
 

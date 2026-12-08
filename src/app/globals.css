@@ -22,6 +22,7 @@
   --display:var(--font-unbounded),"Arial Black",system-ui,sans-serif; --body:var(--font-instrument),"Segoe UI",system-ui,sans-serif;
   --r:22px;
 }
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 .dark{color-scheme:dark; background:var(--black); color:var(--text)}
 *,*::before,*::after{box-sizing:border-box; min-width:0}
 html{scroll-behavior:smooth; scroll-padding-top:84px; -webkit-text-size-adjust:100%}
@@ -71,10 +72,20 @@ section{padding-block:clamp(64px,9vw,112px)}
 .menu-btn[aria-expanded=true] span{background:transparent}
 .menu-btn[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
 .menu-btn[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+.theme-btn{flex:none; width:46px; height:46px; margin-left:12px; border-radius:12px; border:1px solid rgba(255,255,255,.16); background:transparent; color:#fff; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; transition:border-color .2s,color .2s}
+.theme-btn:hover{border-color:var(--orange); color:var(--orange)}
+.theme-btn svg{width:20px; height:20px}
+.theme-btn .i-sun{display:none}
+:root[data-theme=dark] .theme-btn .i-sun{display:block}
+:root[data-theme=dark] .theme-btn .i-moon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme-btn .i-sun{display:block}:root:not([data-theme=light]) .theme-btn .i-moon{display:none}}
+.credit{margin-top:18px; text-align:center; font-size:.8rem; color:#6B6B6B; letter-spacing:.02em}
+.credit b{color:#A3A3A3; font-weight:600}
 .mobile-menu{display:none}
 @media (max-width:960px){
   .nav,.header .head-cta{display:none}
-  .menu-btn{display:inline-flex}
+  .menu-btn{display:inline-flex; margin-left:8px}
+  .theme-btn{margin-left:auto}
   .brand img{height:32px}
   .mobile-menu.open{display:block; position:absolute; inset:100% 0 auto; background:#080808; padding:8px 20px 24px; border-bottom:1px solid rgba(255,255,255,.08); opacity:1; translate:0 0; transition:opacity .25s,translate .25s,display .25s allow-discrete}
   /* @starting-style: animação de entrada nativa do CSS */
