@@ -155,6 +155,12 @@ section{padding-block:clamp(64px,9vw,112px)}
 .panel .actions{margin-top:auto; display:flex; flex-wrap:wrap; gap:10px}
 .models{margin-top:18px; display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
 .model{position:relative; overflow:hidden; padding:22px 24px; border-radius:var(--r); background:var(--surface); border:1px solid var(--line)}
+@media (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .magnetic{transition:translate .25s cubic-bezier(.2,.7,.2,1),background .2s,border-color .2s,color .2s}
+  .models{perspective:900px}
+  .model{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s; transform-style:preserve-3d}
+  .model:hover{border-color:rgba(255,133,0,.35)}
+}
 .model b{font:500 1.25rem var(--display)}
 .model p{margin-top:6px; color:var(--muted); font-size:.95rem}
 .models-foot{margin-top:22px; color:var(--muted); font-size:.98rem}
