@@ -25,7 +25,8 @@ export default function Footer() {
           <div className="fgrid">
             <div>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo.webp" alt="Cyan — Tecnologia e Certificados Digitais" width={560} height={144} loading="lazy" />
+              <img className="logo-escuro" src="/logo-escuro.webp" alt="Cyan — Tecnologia e Certificados Digitais" width={560} height={144} loading="lazy" />
+              <img className="logo-claro" src="/logo-claro.webp" alt="" aria-hidden="true" width={560} height={144} loading="lazy" />
               <p>Certificados digitais e-CPF e e-CNPJ para Jaguariúna, Holambra, Santo Antônio de Posse, Pedreira, Campinas e região.</p>
             </div>
             <div className="social">
