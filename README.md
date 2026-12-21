@@ -17,7 +17,8 @@ Instagram, Facebook, responsável pela LGPD e a lista de cidades atendidas.
 | Perguntas do assistente | `src/components/Wizard.tsx` |
 | Formulário e Política de Privacidade | `src/components/Contact.tsx` e `src/components/Footer.tsx` |
 | Cores, espaçamentos e efeitos | `src/app/globals.css` |
-| Logo | `public/logo.webp` |
+| Logo (escuro) | `public/logo-escuro.webp` |
+| Logo (claro) | `public/logo-claro.webp` |
 | Ícone da aba e imagem de compartilhamento | `src/app/icon.png`, `apple-icon.png`, `opengraph-image.png` |
 
 ## Rodar no computador
