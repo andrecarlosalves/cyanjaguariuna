@@ -7,9 +7,9 @@ export const SITE = {
   url: "https://www.cyanjaguariuna.com.br",
   slogan: "Tecnologia a favor do seu dia a dia!",
   founded: "2019",
-  phoneDisplay: "(19) 97401-2771",
-  phoneE164: "+5519974012771",
-  whatsapp: "5519974012771",
+  phoneDisplay: "(19) 99044-5690",
+  phoneE164: "+5519990445690",
+  whatsapp: "5519990445690",
   address: {
     street: "Rua Silvia Bueno, 259 — Centro",
     city: "Jaguariúna",

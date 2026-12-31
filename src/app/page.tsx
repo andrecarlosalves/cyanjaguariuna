@@ -21,7 +21,7 @@ export default async function Home() {
       "Emissão e renovação de certificados digitais e-CPF e e-CNPJ (A1, A3 e em nuvem) em Jaguariúna e cidades vizinhas.",
     url: SITE.url,
     logo: `${SITE.url}/logo.webp`,
-    telephone: "+55-19-97401-2771",
+    telephone: "+55-19-99044-5690",
     foundingDate: SITE.founded,
     slogan: SITE.slogan,
     address: {
