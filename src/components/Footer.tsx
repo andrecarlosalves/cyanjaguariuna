@@ -61,7 +61,12 @@ export default function Footer() {
               <button type="button" onClick={() => dlg.current?.showModal()}>Política de Privacidade</button>
             </span>
           </div>
-          <p className="credit">Desenvolvido por <b>André Alves</b></p>
+          <p className="credit">
+            Desenvolvido por{" "}
+            <a href="https://www.iasofttech.com.br" target="_blank" rel="noopener noreferrer">
+              <b>SoftTech • Soluções em IA</b>
+            </a>
+          </p>
         </div>
       </footer>
 
