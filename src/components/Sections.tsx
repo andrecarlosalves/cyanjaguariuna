@@ -39,7 +39,7 @@ const CERTS = [
 
 const MODELS = [
   { name: "A1", text: "Arquivo no computador. Validade de 1 ano." },
-  { name: "A3", text: "Em dispositivo, para usar em vários lugares. Até 3 anos." },
+  { name: "A3", text: "Em dispositivo, para usar em vários lugares. Até 2 anos." },
   { name: "Nuvem", text: "Bird ID: acesse pelo celular. Ideal para a área da saúde." },
 ];
 
