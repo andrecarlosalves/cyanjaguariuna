@@ -54,7 +54,8 @@ export default function Header() {
       <div className="wrap">
         <a className="brand" href="#inicio" aria-label="Cyan Certificadora Digital — início">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.webp" alt="Cyan — Tecnologia e Certificados Digitais" width={560} height={144} />
+          <img className="logo-escuro" src="/logo-escuro.webp" alt="Cyan — Tecnologia e Certificados Digitais" width={560} height={144} />
+          <img className="logo-claro" src="/logo-claro.webp" alt="" aria-hidden="true" width={560} height={144} />
         </a>
         <nav className="nav" aria-label="Principal">
           {LINKS.map((l) => (
